@@ -1,0 +1,16 @@
+NES Video Converter v1.0
+Project: Sonic1908 / Nes-Video-Converter
+https://github.com/Sonic1908/Nes-Video-Converter
+
+An original general-purpose video-to-NES converter for authorized video sources.
+The supplied font8x8_basic.h/font.bin derive from Daniel Hepper's public-domain
+8x8 bitmap font; see its header for attribution and references.
+The application icon was created for this release.
+
+No new license is asserted for the project's source code: the original supplied
+project did not contain a license file, and its maintainer must select one before
+granting redistribution rights. Follow any license already published by the owner.
+External dependencies (Python, NumPy, SciPy, Pillow, psutil, TkinterDnD2, optional
+CuPy, FFmpeg and Mesen) have their own licensing terms. This source archive does
+not include FFmpeg, Mesen or a prebuilt Windows executable. If distributing
+bundled binaries, include their applicable license/notice and source obligations.
